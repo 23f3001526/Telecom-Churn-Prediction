@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Churn Prediction Form</title>
+</head>
+<body>
+    <h2>Enter Customer Details</h2>
+    <form action="/predict" method="post">
+        <label>Gender:</label>
+        <select name="Gender" required>
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+        </select><br><br>
+
+        <label>Senior Citizen:</label>
+        <select name="Senior_Citizen" required>
+            <option value="No">No</option>
+            <option value="Yes">Yes</option>
+        </select><br><br>
+
+
+        <label>Tenure Months:</label>
+        <input type="number" name="Tenure_Months" step="1" required><br><br>
+
+        <label>Monthly Charges:</label>
+        <input type="number" name="Monthly_Charges" step="0.01" required><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+</body>
+</html>
